@@ -1,2 +1,3 @@
-  - DOMAIN-SUFFIX,cloudflare.com
-  - DOMAIN-SUFFIX,cloudflare.net
+payload:
+- DOMAIN-SUFFIX,cloudflare.com
+- DOMAIN-SUFFIX,cloudflare.net
